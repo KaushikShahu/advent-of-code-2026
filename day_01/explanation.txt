@@ -1,0 +1,9 @@
+There are 4 functions in my code.
+
+First one to parse input (idk how the int function works but was good enough for me). Never expected it to ignore the \n character in the string.
+
+Second one is the frequency counter (I could also have used collections.Counter but wanted to do it without any imports even from standard library).
+
+Third one to get the 3 highet frequencies. Fouth one to get the 3 Lowest ones. could have done a better job there.
+
+In the main block, used them and got the product of them which was the final answer for both the parts.
