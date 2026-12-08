@@ -1,0 +1,7 @@
+This was a hectic day for me. part 1 was something I figured out but part 2 gave a very hard time.
+
+For part 1, i traversed through n-1 squared points (using i and j) and then took the offsets from 1 to n - (whatever the max of the 2 coordinates would be) using k. Checked for all 4 points to be a '#' and incremented the count.
+
+I messed up on 2nd part trying to rotate the matrix, but it is now just gibberish mess. I tried for 6 hours and then WENT TO AI.
+
+The AI SOLUTION was elegant. It used a sparse matrix to identify the locations of '#' in the input. Checked the x and y coordinate distances between the 2 vectors and then flipped the distance vectors by 90 degrees and added to the 2 points to get the potential 2 points. if both of them were in the matrix, count increemts.
