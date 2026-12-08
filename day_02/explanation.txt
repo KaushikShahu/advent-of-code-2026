@@ -1,0 +1,14 @@
+This day was giving me mod 6 vibes. So even though there might be better solutions, I stuck to that.
+
+Rather than making an infinite stream of 'roygbv', I decided to use a mod 6 cycle instead of the itertools.Cycle.
+
+For the first part, if the next step is the same as the one I am on, +6, otherwise it is the differnce mod 6.
+
+For the next part, I ordered them to get maximum score by placing all the r's first, the the v's, b's and so on to form a pattern with the order: 'rvbgyo' (inverse cycling starting with r) using (-COLORS[i]) % 6.
+
+-COLORS[i] will give : r:0, v:-5, b:-4, g:-3, y:-2, o:-1 (say A to this map)
+A mod 6 will give    : r:0, v:+1, b:+2, g:+3, y:+4, o:+5
+
+Finally I ran the input in the same function as part1.
+
+Needed to use the strip method as \n was breaking the code.
