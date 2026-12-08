@@ -1,0 +1,9 @@
+After a non-existent break of few days, I'm back. This day felt way easier.
+
+I started and found something to infer using the example "??bg?v??": "The maximum instruction cost would be the length from first non-? to last non-? (when all will be different letters)". Checked on other examplles and found that this works.
+
+So I removed the surrounding ? from the string and then made 2 cases (one that the remaining string doesn't have ?(s) and one that does). I solved both of them and now thinking that the second case solution can handle both well with a bit of refactoring.
+
+I used a bucket approach as all different letters will acquire different places in the bucket except when the letter is a ? (Note that one letter can acquire more than 1 place in the bucket, therefore the keys were the position. Example: take the pattern 'rgbrrgbr', here r acquires the 1st & 4th position). The minimum bucket size that gives a place to all distinct letters is the minimum cost to be added.
+
+Part 2 was very easy as it just included to merge all the srings of part 1 to a giant string and passing it as a single element tuple to the above solution.
