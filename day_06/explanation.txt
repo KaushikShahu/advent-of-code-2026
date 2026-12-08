@@ -1,0 +1,11 @@
+This day once again amped up the difficulty at part 2. Part 1 is easy using the inference "The matrix will be an n*n one where n%2 == 1".
+
+Also while solving these problems, I found interesting errors which gave me a lesson to materialize non-standard values (like filter and items) to standard ones as it will create havoc if u don't and just start iterating over them.
+
+My approach was to firstly make the adjacency list (in this case it represents the IDs of bulbs orthogonally adjacent to a bulb) complete, because it wasn't.
+
+Then to process, I removed the ones with the least adjacent bulbs first (4 corners) along with removing their entries from their adjacent bulbs, making those ones now the least. I'll do this until only one element remains and there will be only 1 element remaining at last as long as the inference holds true. If it doesn't, -1 will be returned.
+
+I'm yet to solve the part 2 but I have ideas. I can generate a brighness map to identify which bulbs are removed when (corners being least bright and the center being the most). From that data I can find where the bulb with ID 2026 be possibly placed. Given the Coordinates of bulbs with IDs 1, 2, & 3, I can then find the exact position.
+
+This feels like a QR code. If I visualize the brightness or colours of every bulb in the arrangement, I might find something cool.
